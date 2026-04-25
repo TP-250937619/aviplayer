@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Build artifacts
+build/
+build_new/
+dist/
+dist_new/
+*.spec
+*.exe
+*.pdb
+*.dll
+*.obj
+
+# C/C++ build caches
+cpp-avi-player/build*/
+cpp-hello/build*/
+CMakeCache.txt
+CMakeFiles/
+*.ninja*
+build.ninja
+cmake_install.cmake
+compile_commands.json
+
+# Local tools and downloads
+.tools/
+
+# VS Code workspace settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large sample videos
+test/*.avi
